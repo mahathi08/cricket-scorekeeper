@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>scorecard</title>
+    <link rel="stylesheet" href="scorecard.css">
+</head>
+<body>
+    <div id="container">
+    <a href="live.html">
+        <button>Back to live</button>
+    </a>
+    <a href="summary.html">
+        <button>Match_results</button>
+    </a>
+    <br><br> 
+    <h2>Batting Scorecard</h2>
+    <table id="batting_table">
+        <tr>
+            <th id="bat2">Batter</th>
+            <th>Runs Scored</th>
+            <th>Balls Faced</th>
+            <th>4s</th>
+            <th>6s</th>
+            <th>Strike Rate</th>
+            <th>Status</th>
+        </tr>
+    </table>
+    <table id="first_innings_batting_table">
+        <tr>
+            <th id="bat1">Batter</th>
+            <th>Runs Scored</th>
+            <th>Balls Faced</th>
+            <th>4s</th>
+            <th>6s</th>
+            <th>Strike Rate</th>
+            <th>Status</th>
+        </tr>
+    </table>
+
+    <h2>Bowling Scorecard</h2>
+    <table id="bowling_table">
+        <tr>
+            <th id="bowl2">Bowler</th>
+            <th>Overs</th>
+            <th>Maidens</th>
+            <th>Runs Conceded</th>
+            <th>Wickets</th>
+            <th>Economy Rate</th>
+        </tr>
+    </table>
+    <table id="first_innings_bowling_table">
+        <tr>
+            <th id="bowl1">Bowler</th>
+            <th>Overs</th>
+            <th>Maidens</th>
+            <th>Runs Conceded</th>
+            <th>Wickets</th>
+            <th>Economy Rate</th>
+        </tr>
+    </table>
+    <br><br><br>
+</div>
+<div id="show_score"></div>
+<script src="score.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>live</title>
+    <link rel="stylesheet" href="live.css">
+</head>
+<body>
+    <div id="container">
+        <h3> <span id="display"></span></h3>
+        <table id="batter_table">
+            <thead>
+                <tr>
+                    <td>Batter</td>
+                    <td>Runs Scored</td>
+                    <td>Balls Faced</td>
+                    <td>4s</td>
+                    <td>6s</td>
+                    <td>Strike Rate</td>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td id="striker">Strike Batter</td>
+                <td id="striker_runs">Runs Scored</td>
+                <td id="striker_balls">Balls Faced</td>
+                <td id="striker_4s">4s</td>
+                <td id="striker_6s">6s</td>
+                <td id="striker_strike_rate">Strike Rate</td>
+            </tr>
+            <tr>
+                <td id="non-striker">Non-Strike Batter</td>
+                <td id="non-striker_runs">Runs Scored</td>
+                <td id="non-striker_balls">Balls Faced</td>
+                <td id="non-striker_4s">4s</td>
+                <td id="non-striker_6s">6s</td>
+                <td id="non-striker_strike_rate">Strike Rate</td>
+            </tr>
+        </tbody>
+        </table>
+
+        <br><br>
+        <table id="bowling_section">
+            <thead>
+                <td>Bowler</td>
+                <td>Overs</td>
+                <td>Maidens</td>
+                <td>Runs Conceded</td>
+                <td>Wickets</td>
+                <td>Economy Rate</td>
+            </thead>
+            <tbody>
+                <tr>
+                    <td id="bowler">Bowler</td>
+                    <td id="bowler_overs">Overs</td>
+                    <td id="maidens">Maidens</td>
+                    <td id="runs_conceded">Runs Conceded</td>
+                    <td id="wickets">Wickets</td>
+                    <td id="economy_rate">Economy Rate</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Present Over:<span id="over"></span></h3>
+        <br>
+        <label for="score_button">Click Score : </label>
+        <button id="0_runs">0</button>
+        <button id="1_run">1</button>
+        <button id="2_runs">2</button>
+        <button id="3_runs">3</button>
+        <button id="4_runs">4</button>
+        <button id="6_runs">6</button>
+        <button id="wicket">wicket</button>
+        <button id="run_out">run_out</button>
+        <button id="wide" >wide</button>
+        <button id="no_ball">no_ball</button>
+        <button id="byes">byes</button>
+        <button id="leg_byes">leg_byes</button>
+        <!-- <input type="number" id="run_out_runs" placeholder="Enter run_out_runs"> -->
+        <br>
+        <br>
+        <br>
+        <a href="scorecard.html"><button >Scorecard</button></a>
+        
+        <a href="index.html"><button>Back to setup_page</button></a>
+        <a href="summary.html"><button>Match_results</button></a>
+
+        <br><br>
+    </div>
+    <p id="ball_commentary"></p>
+</body>
+<script src="score.js"></script>
+</html>

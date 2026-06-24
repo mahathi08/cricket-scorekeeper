@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="setup.css">
+    <title>setup</title>
+</head>
+<body>
+    <div id="container">
+        <label for="team1">Team1 Name : </label>
+        <input type="text" id="team1" name="Team1" placeholder="Enter the name of Team1">
+        <br>
+        <br>
+        <label for="team2">Team2 Name : </label>
+        <input type="text" id="team2" name="Team2" placeholder="Enter the name of Team2">
+        <br>
+        <br>
+        <label for="toss_winner">Toss Winner : </label>
+        <select name="toss_winner" id="toss_winner">
+            <option disabled selected>Select Toss Winner</option>
+            <option value="team1">Team1</option>
+            <option value="team2">Team2</option>
+        </select>
+        <br>
+        <br>
+        <label for="toss_decision">Toss Decision : </label>
+        <select name="toss_decision" id="toss_decision">
+            <option disabled selected>Select Toss Decision</option>
+            <option value="bat">Bat</option>
+            <option value="bowl">Bowl</option>
+        </select>
+        <br><br>
+        <label for="total_overs">Number of Overs: </label>
+        <input type="number" id="total_overs" placeholder="Enter number of overs">
+        <br>
+        <br>
+        <button onclick="start_match()">Start Match</button>
+        <a href="live.html">
+            <button>Back to live</button>
+        </a>
+    </div>
+</body>
+<script src="score.js"></script>
+</html>

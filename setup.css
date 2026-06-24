@@ -1,0 +1,62 @@
+body {
+    background-image: url("stadium.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container{
+    background-color: rgba(10, 190, 172, 0.7);
+    padding: 40px 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 50%;
+    height: 80vh;
+    text-align: center;
+}
+
+#container label {
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: #000000;
+    display: block;
+    margin-bottom: 8px;
+}
+
+#container input[type="text"],
+#container input[type="number"],
+#container select {
+    width: 80%;
+    padding: 10px;
+    background-color: rgb(247, 251, 248);
+    margin-bottom: 20px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#container button,
+#container a button {
+    background: linear-gradient(to right, #b90875, #0e3982);
+    color: white;
+    border: none;
+    font-weight: bold;
+    margin-right: 20px;
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.1s ease;
+}
+
+#container button:hover,
+#container a button:hover {
+    background: linear-gradient(to right, #5b0eb3, #1e63e2);
+}
+
+

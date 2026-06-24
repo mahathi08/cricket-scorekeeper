@@ -1,0 +1,99 @@
+body {
+    background-image: url("stadium.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#container{
+    background-color: rgba(10, 190, 172, 0.7);
+    padding: 0px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 60%;
+    height: 80vh;
+    text-align: center;
+    overflow-y: auto;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #19120e;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+thead {
+    background-color: #443e1a;
+    color: white;
+}
+
+button {
+    background: linear-gradient(to right, #317c05, #760607);
+    color: white;
+    border: none;
+    /* font-weight: bold; */
+    margin-right: 5px;
+    padding: 10px 10px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.1s ease;
+}
+
+button:hover {
+    background: linear-gradient(to right, #5b0eb3, #1e63e2);
+}
+
+#ball_commentary {
+    background-color: #320303;
+    font-size: 1.5rem;
+    color: #ddcbcb;
+    font-weight: bolder;
+    width: fit-content; 
+    padding: 5px 13px;
+    border-radius: 0.5pc;
+    margin: 5px auto; 
+    text-align: center; 
+}
+
+#container label {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+a button {
+    background: linear-gradient(to right, #b90875, #0e3982);
+    color: white;
+    border: none;
+    font-weight: bold;
+    margin-right: 20px;
+    padding: 10px 10px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.1s ease;
+}
+
